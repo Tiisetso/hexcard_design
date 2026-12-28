@@ -8,12 +8,14 @@ These are my designs. Please ask before using them.
 
 The channel measures **54.50 × 86.50 × 1.00 mm**. The models were checked digitally with a 53.98 × 85.60 × 0.76 mm card. Check the fit with a spare card before printing a batch.
 
-| STEP model | Keychain | Chin | Width × length × thickness |
-|---|---|---|---|
-| [Chin and keychain](chin-and-keychain.step) | Yes | Yes | 58.1 × 106.1 × 4 mm |
-| [Chin only](chin-only.step) | No | Yes | 58.1 × 98.1 × 4 mm |
-| [Keychain only](keychain-only.step) | Yes | No | 58.1 × 98.1 × 4 mm |
-| [Minimal](minimal.step) | No | No | 58.1 × 90.1 × 4 mm |
+| STEP model | Keychain | Chin | Width × length × thickness | PLA (est.) | PETG (est.) |
+|---|---|---|---|---:|---:|
+| [Chin and keychain](chin-and-keychain.step) | Yes | Yes | 58.1 × 106.1 × 4 mm | 7.6 g | 7.8 g |
+| [Chin only](chin-only.step) | No | Yes | 58.1 × 98.1 × 4 mm | 7.2 g | 7.3 g |
+| [Keychain only](keychain-only.step) | Yes | No | 58.1 × 98.1 × 4 mm | 6.1 g | 6.3 g |
+| [Minimal](minimal.step) | No | No | 58.1 × 90.1 × 4 mm | 5.7 g | 5.8 g |
+
+Filament estimates cover one holder at 100% scale, excluding purge, brim and supports. I sliced each design in OrcaSlicer 2.5.5 with a 0.4 mm nozzle, 0.20 mm layers, three walls, five top layers, four bottom layers and 15% crosshatch infill. The estimates assume 1.24 g/cm³ for PLA and 1.27 g/cm³ for PETG. Check your slicer preview for the total with your filament and printer settings.
 
 ## Printing
 
